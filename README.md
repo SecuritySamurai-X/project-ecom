@@ -1,6 +1,6 @@
-# Synthetic E‑commerce Data Pipeline
+# Synthetic E‑commerce project
 
-This repo solves the Cursor “Develop with Cursor (A-SDLC)” exercise by generating synthetic e-commerce CSVs, loading them into SQLite, and running an analytical SQL query.
+Develop with Cursor (A-SDLC) exercise by generating synthetic e-commerce CSVs, loading them into SQLite, and running an analytical SQL query.
 
 ## Prerequisites
 
