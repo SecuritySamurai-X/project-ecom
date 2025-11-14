@@ -30,6 +30,17 @@ CSV files are written under `data/raw/`:
 - `order_items.csv`
 - `payments.csv`
 
+### data/
+  raw/
+  generate_ecom_data.py
+db/
+  ingest.py
+  ecom.db   (optional – see below)
+queries/
+  revenue_report.sql
+requirements.txt
+README.md
+
 ### Prompt used in Cursor
 
 ```
