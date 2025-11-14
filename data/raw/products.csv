@@ -1,0 +1,101 @@
+product_id,name,category,price,cost,is_active,created_at
+P000001,Down-sized discrete core,Home,198.41,118.8,False,2025-07-28
+P000002,Stand-alone intangible productivity,Sports,132.78,61.32,True,2022-03-25
+P000003,Automated mission-critical groupware,Automotive,281.46,141.73,True,2023-04-14
+P000004,Ergonomic client-driven Local Area Network,Automotive,202.77,145.94,True,2025-03-22
+P000005,Enterprise-wide leadingedge capacity,Toys,310.45,186.2,False,2023-10-08
+P000006,Monitored heuristic paradigm,Kitchen,30.47,20.28,True,2024-10-15
+P000007,Visionary methodical alliance,Automotive,21.29,10.52,False,2021-12-24
+P000008,Customizable analyzing functionalities,Automotive,84.13,49.69,False,2022-09-28
+P000009,Function-based 24hour extranet,Sports,138.67,85.8,False,2025-04-09
+P000010,User-friendly secondary middleware,Automotive,80.94,40.98,True,2023-12-05
+P000011,Public-key zero tolerance definition,Automotive,41.93,26.0,True,2022-12-21
+P000012,User-centric tertiary strategy,Outdoors,481.76,357.99,False,2021-12-23
+P000013,Robust analyzing process improvement,Beauty,234.5,143.26,True,2024-01-31
+P000014,Universal system-worthy orchestration,Home,266.05,201.62,True,2023-08-21
+P000015,Reactive next generation task-force,Home,392.83,245.11,True,2025-08-16
+P000016,Implemented system-worthy policy,Toys,156.24,87.5,True,2024-12-30
+P000017,Enterprise-wide object-oriented synergy,Sports,251.68,138.45,False,2023-07-23
+P000018,Profit-focused optimal knowledge user,Automotive,86.25,66.88,True,2022-10-31
+P000019,Enterprise-wide object-oriented time-frame,Electronics,99.03,58.84,True,2023-01-25
+P000020,Compatible incremental installation,Toys,176.83,71.35,True,2025-06-15
+P000021,Vision-oriented global strategy,Electronics,203.4,111.55,True,2025-07-03
+P000022,User-friendly coherent matrix,Sports,398.68,281.79,True,2023-11-25
+P000023,Optimized radical instruction set,Electronics,12.55,8.6,True,2023-04-29
+P000024,Expanded even-keeled neural-net,Kitchen,441.31,198.04,True,2024-07-05
+P000025,Proactive eco-centric knowledgebase,Home,284.8,150.22,False,2024-08-06
+P000026,User-friendly zero tolerance benchmark,Electronics,266.7,135.79,True,2023-11-22
+P000027,Seamless incremental matrix,Beauty,226.73,178.52,False,2024-07-25
+P000028,Ameliorated multimedia challenge,Outdoors,82.87,45.49,True,2024-12-06
+P000029,Fully-configurable well-modulated Internet solution,Toys,373.91,272.66,True,2024-11-27
+P000030,Monitored human-resource focus group,Sports,152.33,86.23,True,2022-07-06
+P000031,Pre-emptive optimal challenge,Beauty,175.85,71.8,True,2023-09-21
+P000032,Total systematic matrix,Automotive,241.4,116.57,True,2022-05-14
+P000033,Face-to-face multimedia Graphical User Interface,Sports,150.82,116.8,True,2022-07-06
+P000034,Quality-focused radical interface,Beauty,235.96,186.89,True,2024-02-19
+P000035,Focused zero tolerance middleware,Kitchen,482.43,235.1,True,2023-01-10
+P000036,Cross-platform logistical policy,Kitchen,316.79,185.44,True,2024-02-12
+P000037,Horizontal local info-mediaries,Outdoors,12.47,5.81,True,2023-11-05
+P000038,Up-sized 24hour flexibility,Sports,499.58,342.44,False,2025-06-01
+P000039,Balanced systemic approach,Outdoors,302.26,207.84,True,2021-12-11
+P000040,Distributed intangible collaboration,Home,224.46,153.75,True,2025-08-23
+P000041,Triple-buffered holistic architecture,Beauty,130.07,65.37,True,2023-07-16
+P000042,Stand-alone dedicated throughput,Electronics,376.21,298.34,True,2024-08-16
+P000043,Vision-oriented methodical Graphical User Interface,Outdoors,481.03,356.14,True,2025-10-26
+P000044,Enterprise-wide uniform focus group,Kitchen,499.44,360.17,True,2023-12-04
+P000045,Customizable systematic groupware,Toys,144.9,71.43,False,2025-03-20
+P000046,Synergistic 24/7 moderator,Automotive,224.6,151.57,True,2025-10-15
+P000047,Centralized solution-oriented intranet,Electronics,73.83,37.43,False,2022-03-20
+P000048,Seamless asynchronous matrices,Sports,486.63,278.16,True,2022-09-30
+P000049,Grass-roots contextually-based moderator,Sports,160.71,74.95,True,2024-05-23
+P000050,Expanded content-based core,Electronics,201.98,146.38,False,2024-07-08
+P000051,Seamless bi-directional time-frame,Home,241.86,122.63,True,2025-03-02
+P000052,Enhanced multi-tasking focus group,Beauty,286.27,213.21,True,2022-11-23
+P000053,Realigned non-volatile policy,Home,299.37,142.94,True,2021-12-13
+P000054,Innovative didactic function,Electronics,457.91,313.41,True,2024-04-29
+P000055,Configurable tangible array,Toys,370.94,213.95,True,2024-10-03
+P000056,User-centric 6thgeneration architecture,Sports,466.78,290.72,True,2022-10-30
+P000057,Function-based bi-directional framework,Toys,38.99,28.23,True,2024-06-16
+P000058,Persevering modular core,Beauty,39.77,19.23,True,2023-10-01
+P000059,Upgradable systemic hub,Outdoors,158.57,77.39,True,2024-02-09
+P000060,Progressive intermediate intranet,Automotive,243.1,192.37,True,2024-09-28
+P000061,Business-focused object-oriented Graphic Interface,Automotive,34.15,26.29,True,2025-05-25
+P000062,Streamlined disintermediate implementation,Outdoors,303.32,240.73,True,2023-08-21
+P000063,Intuitive high-level strategy,Electronics,386.3,295.03,True,2025-05-26
+P000064,Open-source global application,Beauty,169.91,119.86,False,2023-11-25
+P000065,Synchronized composite parallelism,Electronics,186.63,85.38,True,2024-05-01
+P000066,Focused upward-trending adapter,Kitchen,464.7,327.47,True,2025-04-03
+P000067,Fully-configurable systematic time-frame,Outdoors,302.4,238.51,True,2024-05-24
+P000068,Compatible demand-driven archive,Toys,13.31,7.85,True,2025-04-19
+P000069,Digitized modular solution,Sports,310.25,180.38,True,2022-10-04
+P000070,Intuitive object-oriented projection,Home,257.53,141.11,True,2025-01-03
+P000071,Distributed bi-directional attitude,Home,216.56,137.54,False,2025-01-24
+P000072,Streamlined client-driven paradigm,Sports,59.4,37.66,True,2025-08-07
+P000073,Adaptive 5thgeneration open system,Home,203.56,153.99,True,2025-03-02
+P000074,Ameliorated 24/7 adapter,Home,485.46,209.02,True,2023-08-10
+P000075,Programmable hybrid array,Sports,224.62,108.7,True,2022-07-29
+P000076,Synergistic discrete interface,Home,332.57,252.62,True,2022-03-30
+P000077,Advanced actuating conglomeration,Electronics,222.83,145.48,True,2022-09-22
+P000078,Secured systematic array,Outdoors,264.33,135.25,False,2021-12-26
+P000079,Monitored full-range interface,Home,130.81,74.9,True,2025-02-12
+P000080,Extended secondary circuit,Home,499.9,209.75,True,2024-10-20
+P000081,Customizable interactive methodology,Toys,457.34,190.56,True,2023-06-18
+P000082,Advanced next generation interface,Beauty,250.8,193.44,True,2025-06-24
+P000083,Customer-focused logistical productivity,Sports,459.06,257.45,True,2025-10-26
+P000084,Function-based cohesive solution,Sports,450.53,272.73,True,2022-09-11
+P000085,Digitized regional collaboration,Kitchen,414.33,320.05,False,2025-08-29
+P000086,Quality-focused human-resource paradigm,Kitchen,89.46,48.44,True,2022-10-01
+P000087,Persevering bottom-line function,Outdoors,156.77,86.41,True,2024-08-15
+P000088,Function-based incremental projection,Outdoors,289.06,230.5,True,2024-12-18
+P000089,Organic high-level secured line,Outdoors,352.54,244.88,True,2024-02-27
+P000090,Cross-platform 6thgeneration toolset,Sports,127.94,69.52,True,2022-08-08
+P000091,Face-to-face actuating orchestration,Home,97.33,73.01,False,2024-11-14
+P000092,Devolved actuating encoding,Automotive,403.87,273.65,False,2022-02-03
+P000093,Mandatory logistical policy,Beauty,95.46,54.61,True,2024-06-17
+P000094,Streamlined homogeneous time-frame,Automotive,290.17,202.46,True,2022-09-09
+P000095,Future-proofed directional framework,Home,347.94,243.79,True,2025-03-24
+P000096,Sharable attitude-oriented approach,Sports,352.33,153.88,True,2022-03-16
+P000097,User-friendly 4thgeneration info-mediaries,Outdoors,22.27,11.51,True,2022-10-22
+P000098,Cross-group encompassing strategy,Outdoors,65.6,30.61,True,2024-12-08
+P000099,Right-sized asymmetric solution,Automotive,406.45,239.64,True,2025-09-18
+P000100,Optional background leverage,Sports,363.7,287.36,False,2022-11-14
